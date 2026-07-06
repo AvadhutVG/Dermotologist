@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Before & After Gallery | Dr. Meera Sharma Skin Clinic</title>
+  <meta name="description" content="See real before & after results from Dr. Meera Sharma's clinic. Verified transformations for acne, pigmentation, hair loss & laser treatments in Mumbai.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://unpkg.com/img-comparison-slider@8/dist/styles.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script type="module" src="https://unpkg.com/img-comparison-slider@8/dist/index.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/populate-config.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 1. STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" data-config-text="clinicName">Dr. Meera Sharma</a>
+      <nav class="navbar__nav">
+        <ul class="navbar__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor.html">Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" data-config-href="whatsapp" class="btn btn--whatsapp btn--pill hide-on-mobile" target="_blank"><i
+            data-lucide="message-circle"></i> WhatsApp Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER -->
+  <section class="page-hero bg-surface" style="padding-top: 120px;">
+    <div class="container">
+      <div class="breadcrumb" data-aos="fade-down"><a href="index.html">Home</a> / <span>Gallery</span></div>
+      <h1 class="page-hero__title" data-aos="fade-up">Real Transformations</h1>
+      <p class="page-hero__subtitle" data-aos="fade-up" data-aos-delay="100">Browse through our before and after gallery
+        to see the real results achieved by our patients through personalised clinical treatments.</p>
+    </div>
+  </section>
+
+  <!-- MAIN GALLERY SECTION -->
+  <section class="section">
+    <div class="container">
+
+      <!-- 3. FILTER TABS -->
+      <div class="services-filter-wrapper text-center" data-aos="fade-up">
+        <div class="filter-bar" id="gallery-filter" style="justify-content: center;">
+          <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Acne">Acne</button>
+          <button class="filter-btn" data-filter="Hair Loss">Hair Loss</button>
+          <button class="filter-btn" data-filter="Pigmentation">Pigmentation</button>
+          <button class="filter-btn" data-filter="Laser">Laser</button>
+          <button class="filter-btn" data-filter="Anti-Ageing">Anti-Ageing</button>
+        </div>
+      </div>
+
+      <!-- 4. GALLERY GRID (12 Cards) -->
+      <div class="gallery-grid" id="gallery-grid">
+
+        <!-- Card 1 -->
+        <div class="gallery-card" data-category="Acne" data-aos="fade-up">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Acne</span>
+            <h3>Severe Cystic Acne</h3>
+            <p><strong>Treatment:</strong> Chemical Peels + Topicals</p>
+            <p><strong>Sessions:</strong> 6</p>
+            <p><strong>Age:</strong> 24</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="gallery-card" data-category="Hair Loss" data-aos="fade-up" data-aos-delay="50">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Hair Loss</span>
+            <h3>Male Pattern Baldness</h3>
+            <p><strong>Treatment:</strong> PRP Therapy</p>
+            <p><strong>Sessions:</strong> 8</p>
+            <p><strong>Age:</strong> 35</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="gallery-card" data-category="Pigmentation" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Pigmentation</span>
+            <h3>Melasma on Cheeks</h3>
+            <p><strong>Treatment:</strong> Laser Toning</p>
+            <p><strong>Sessions:</strong> 5</p>
+            <p><strong>Age:</strong> 42</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="gallery-card" data-category="Laser" data-aos="fade-up">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Laser</span>
+            <h3>Facial Hair Growth</h3>
+            <p><strong>Treatment:</strong> Diode Laser Reduction</p>
+            <p><strong>Sessions:</strong> 6</p>
+            <p><strong>Age:</strong> 28</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="gallery-card" data-category="Anti-Ageing" data-aos="fade-up" data-aos-delay="50">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1543610892-0b1f7e6d8ac1?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Anti-Ageing</span>
+            <h3>Forehead Lines</h3>
+            <p><strong>Treatment:</strong> Botox / Neuromodulators</p>
+            <p><strong>Sessions:</strong> 1</p>
+            <p><strong>Age:</strong> 45</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="gallery-card" data-category="Acne" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Acne</span>
+            <h3>Hormonal Breakouts</h3>
+            <p><strong>Treatment:</strong> Salicylic Acid Peels</p>
+            <p><strong>Sessions:</strong> 4</p>
+            <p><strong>Age:</strong> 22</p>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="gallery-card" data-category="Hair Loss" data-aos="fade-up">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Hair Loss</span>
+            <h3>Female Hair Thinning</h3>
+            <p><strong>Treatment:</strong> Mesotherapy + Biotin</p>
+            <p><strong>Sessions:</strong> 6</p>
+            <p><strong>Age:</strong> 31</p>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="gallery-card" data-category="Pigmentation" data-aos="fade-up" data-aos-delay="50">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1531123897727-8f129e1b28ce?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Pigmentation</span>
+            <h3>Sun Spots & Freckles</h3>
+            <p><strong>Treatment:</strong> Q-Switch Laser</p>
+            <p><strong>Sessions:</strong> 3</p>
+            <p><strong>Age:</strong> 50</p>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="gallery-card" data-category="Laser" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1526413232644-8a40f41ce931?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Laser</span>
+            <h3>Unwanted Tattoo</h3>
+            <p><strong>Treatment:</strong> Nd:YAG Tattoo Removal</p>
+            <p><strong>Sessions:</strong> 8</p>
+            <p><strong>Age:</strong> 29</p>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="gallery-card" data-category="Anti-Ageing" data-aos="fade-up">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Anti-Ageing</span>
+            <h3>Nasolabial Folds (Smile Lines)</h3>
+            <p><strong>Treatment:</strong> Hyaluronic Acid Fillers</p>
+            <p><strong>Sessions:</strong> 1</p>
+            <p><strong>Age:</strong> 48</p>
+          </div>
+        </div>
+
+        <!-- Card 11 -->
+        <div class="gallery-card" data-category="Acne" data-aos="fade-up" data-aos-delay="50">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Acne</span>
+            <h3>Post-Acne Scars (Pitted)</h3>
+            <p><strong>Treatment:</strong> Fractional CO2 Laser</p>
+            <p><strong>Sessions:</strong> 5</p>
+            <p><strong>Age:</strong> 27</p>
+          </div>
+        </div>
+
+        <!-- Card 12 -->
+        <div class="gallery-card" data-category="Pigmentation" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-slider-wrapper" onclick="openLightbox(this)" tabindex="0">
+            <img-comparison-slider>
+              <img slot="first" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="Before">
+              <img slot="second" src="https://images.unsplash.com/photo-1500917293891-ef795e70e1f6?auto=format&fit=crop&q=80&w=600" width="100%" style="object-fit:cover; height:300px;" alt="After">
+            </img-comparison-slider>
+            <div class="expand-icon"><i data-lucide="maximize-2"></i></div>
+          </div>
+          <div class="gallery-card-info">
+            <span class="badge badge--primary">Pigmentation</span>
+            <h3>Under-Eye Dark Circles</h3>
+            <p><strong>Treatment:</strong> Peels + Tear Trough Fillers</p>
+            <p><strong>Sessions:</strong> 4</p>
+            <p><strong>Age:</strong> 33</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. DISCLAIMER SECTION -->
+  <section class="section bg-surface">
+    <div class="container text-center" data-aos="fade-up">
+      <i data-lucide="info"
+        style="color: var(--text-muted); width: 32px; height: 32px; margin-bottom: var(--sp-4);"></i>
+      <h3 style="color: var(--text-secondary); margin-bottom: var(--sp-2);">Medical Disclaimer</h3>
+      <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto; font-size: var(--text-sm);">The before and
+        after images shown in this gallery are of actual patients. However, individual results may vary based on skin
+        type, age, severity of the condition, and adherence to post-treatment care. Please consult Dr. Meera Sharma for
+        a personalised assessment and treatment plan.</p>
+    </div>
+  </section>
+
+  <!-- 6. CTA SECTION -->
+  <section class="doc-cta section" id="book">
+    <div class="container">
+      <div class="cta-box" data-aos="zoom-in">
+        <h2>Get similar results for your skin</h2>
+        <p>Take the first step towards healthy, glowing skin. Book a consultation with Dr. Sharma today.</p>
+        <div class="cta-buttons">
+          <a href="#" data-config-href="whatsapp" class="btn btn--whatsapp" target="_blank"><i
+              data-lucide="message-circle"></i> Book Consultation</a>
+          <a href="booking.html" class="btn btn--outline"
+            style="border-color: white; color: white; background: transparent;">Schedule Online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 18. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Dr. Meera Sharma</h3>
+          <p>Mumbai's Most Trusted Skin Specialist</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram" data-config-href="instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" aria-label="Facebook" data-config-href="facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" aria-label="YouTube" data-config-href="youtube"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#acne-treatment-mumbai">Acne Treatment</a></li>
+            <li><a href="services.html#hair-loss-prp-mumbai">Hair Loss</a></li>
+            <li><a href="services.html#laser-hair-removal-mumbai">Laser</a></li>
+            <li><a href="services.html#pigmentation-melasma-mumbai">Pigmentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="doctor.html">About Doctor</a></li>
+            <li><a href="gallery.html">Results & Gallery</a></li>
+            <li><a href="blog.html">Skin Care Blog</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i data-lucide="map-pin"></i> <span data-config-text="area">Bandra West</span>, <span data-config-text="city">Mumbai</span></li>
+            <li><i data-lucide="phone"></i> <span data-config-text="phone">+91 98765 43210</span></li>
+            <li><i data-lucide="mail"></i> <span data-config-text="email">hello@drmeera.in</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr. Meera Sharma Clinic. All rights reserved.</p>
+        <p>Made with ❤️ in Mumbai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-overlay" id="gallery-lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close Lightbox"><i
+          data-lucide="x"></i></button>
+      <div id="lightbox-body" class="lightbox-body">
+        <!-- Slider clone gets injected here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    lucide.createIcons();
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Sticky Navbar & Mobile Menu
+    const navbar = document.getElementById('navbar');
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Gallery Filter Logic
+    const filterBtns = document.querySelectorAll('#gallery-filter .filter-btn');
+    const galleryCards = document.querySelectorAll('.gallery-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active from all
+        filterBtns.forEach(b => b.classList.remove('filter-btn--active'));
+        // Add active to clicked
+        btn.classList.add('filter-btn--active');
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        galleryCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.style.display = 'block';
+            setTimeout(() => {
+              card.style.opacity = '1';
+              card.style.transform = 'scale(1)';
+            }, 10);
+          } else {
+            card.style.opacity = '0';
+            card.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+              card.style.display = 'none';
+            }, 300);
+          }
+        });
+      });
+    });
+
+    // Lightbox Logic
+    const lightbox = document.getElementById('gallery-lightbox');
+    const lightboxBody = document.getElementById('lightbox-body');
+
+    function openLightbox(element) {
+      // Clone the slider inside the clicked element
+      const slider = element.querySelector('img-comparison-slider').cloneNode(true);
+
+      lightboxBody.innerHTML = '';
+      lightboxBody.appendChild(slider);
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden'; // prevent background scrolling
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+      setTimeout(() => {
+        lightboxBody.innerHTML = ''; // Clear memory
+      }, 300);
+    }
+
+    // Close lightbox on escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+        closeLightbox();
+      }
+    });
+
+    // Close lightbox on overlay click
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+
+</html>

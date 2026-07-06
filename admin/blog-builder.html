@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Builder | Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/blog-builder.css">
+
+  <!-- Load blog data for editing existing posts -->
+  <script src="../js/config.js"></script>
+  <script src="../js/blogs-data.js"></script>
+</head>
+
+<body class="blog-builder-body">
+
+  <!-- TOP BAR -->
+  <header class="bb-topbar">
+    <div class="bb-topbar__left">
+      <a href="../index.html" class="bb-topbar__logo">✦ Blog Builder</a>
+      <div class="bb-topbar__divider"></div>
+      <span class="bb-topbar__title">Create & Edit Posts</span>
+    </div>
+    <div class="bb-topbar__actions">
+      <button class="bb-btn bb-btn--outline bb-btn--sm" onclick="saveDraft()">💾 Save Draft</button>
+      <button class="bb-btn bb-btn--outline bb-btn--sm" onclick="loadDraft()">📂 Load Draft</button>
+      <button class="bb-btn bb-btn--outline bb-btn--sm" onclick="copyJSON()">📋 Copy JSON</button>
+      <button class="bb-btn bb-btn--primary bb-btn--sm" onclick="exportJSON()">⬇ Export Post</button>
+      <button class="bb-btn bb-btn--success bb-btn--sm" onclick="exportAll()">📦 Export All</button>
+    </div>
+  </header>
+
+  <!-- MAIN LAYOUT -->
+  <div class="bb-layout">
+
+    <!-- LEFT SIDEBAR — Metadata -->
+    <aside class="bb-sidebar">
+
+      <!-- Edit Existing -->
+      <div class="bb-existing-posts">
+        <p class="bb-panel-title">📂 Edit Existing Post</p>
+        <div class="bb-post-select-wrapper">
+          <select id="existing-posts-select" class="bb-select"></select>
+          <button class="bb-btn bb-btn--primary bb-btn--sm" onclick="loadExistingPost()">Load</button>
+        </div>
+      </div>
+
+      <div class="bb-section-divider"></div>
+
+      <p class="bb-panel-title">📝 Post Details</p>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Title *</label>
+        <input type="text" id="meta-title" class="bb-input" placeholder="Your blog post title...">
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">URL Slug (auto-generated)</label>
+        <input type="text" id="meta-id" class="bb-input" placeholder="auto-generated-from-title" style="color:var(--bb-text-dim);">
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Category</label>
+        <select id="meta-category" class="bb-select">
+          <option value="Skin">Skin</option>
+          <option value="Hair">Hair</option>
+          <option value="Treatments">Treatments</option>
+          <option value="Lifestyle">Lifestyle</option>
+        </select>
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Tags (press Enter to add)</label>
+        <div class="bb-tags-container" id="tags-container">
+          <input type="text" class="bb-tags-input" id="tags-input" placeholder="Add a tag...">
+        </div>
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Date</label>
+        <input type="date" id="meta-date" class="bb-input">
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Author</label>
+        <input type="text" id="meta-author" class="bb-input" placeholder="Dr. Sharma">
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Author Title</label>
+        <input type="text" id="meta-author-title" class="bb-input" placeholder="Senior Dermatologist, Mumbai">
+      </div>
+
+      <div class="bb-section-divider"></div>
+      <p class="bb-panel-title">🖼️ Hero Image</p>
+
+      <div class="bb-form-group">
+        <div id="hero-preview" class="bb-hero-preview">
+          <span>📷 Click or drag image here</span>
+        </div>
+        <input type="file" id="hero-file-input" accept="image/*" style="display:none">
+        <input type="text" id="hero-url" class="bb-input" placeholder="Or paste image URL..." oninput="updateHeroPreview()">
+        <div style="margin-top:8px;">
+          <input type="text" id="hero-alt" class="bb-input" placeholder="Alt text for hero image...">
+        </div>
+      </div>
+
+      <div class="bb-section-divider"></div>
+      <p class="bb-panel-title">🔍 SEO</p>
+
+      <div class="bb-form-group">
+        <label class="bb-label">SEO Title (optional override)</label>
+        <input type="text" id="meta-seo-title" class="bb-input" placeholder="Custom SEO title...">
+      </div>
+
+      <div class="bb-form-group">
+        <label class="bb-label">Excerpt / Meta Description</label>
+        <textarea id="meta-excerpt" class="bb-textarea" placeholder="Brief description for search results and card previews..." rows="3"></textarea>
+      </div>
+
+      <div class="bb-section-divider"></div>
+      <p class="bb-panel-title">🔗 Related Posts</p>
+
+      <div class="bb-related-list" id="related-posts-list">
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const list = document.getElementById('related-posts-list');
+            if (typeof BLOG_POSTS !== 'undefined') {
+              BLOG_POSTS.forEach(p => {
+                list.innerHTML += `
+                  <label class="bb-related-item">
+                    <input type="checkbox" value="${p.id}">
+                    <span>${p.title.substring(0, 50)}${p.title.length > 50 ? '...' : ''}</span>
+                  </label>`;
+              });
+            } else {
+              list.innerHTML = '<p style="color:var(--bb-text-dim);font-size:0.8rem;">No posts available</p>';
+            }
+          });
+        </script>
+      </div>
+
+      <div class="bb-section-divider"></div>
+
+      <button class="bb-btn bb-btn--danger bb-btn--sm" onclick="clearAll()" style="width:100%;">🗑 Clear All</button>
+
+    </aside>
+
+    <!-- MAIN EDITOR -->
+    <main class="bb-editor">
+
+      <!-- Block Toolbar -->
+      <div class="bb-block-toolbar">
+        <button class="bb-block-btn" onclick="addBlock('paragraph')"><span>📝</span> Paragraph</button>
+        <button class="bb-block-btn" onclick="addBlock('heading')"><span>📌</span> Heading</button>
+        <button class="bb-block-btn" onclick="addBlock('list')"><span>📋</span> List</button>
+        <button class="bb-block-btn" onclick="addBlock('image')"><span>🖼️</span> Image</button>
+        <button class="bb-block-btn" onclick="addBlock('callout')"><span>💡</span> Callout</button>
+        <button class="bb-block-btn" onclick="addBlock('quote')"><span>💬</span> Quote</button>
+        <button class="bb-block-btn" onclick="addBlock('cta')"><span>📣</span> CTA Block</button>
+        <button class="bb-block-btn" onclick="addBlock('divider')"><span>➖</span> Divider</button>
+      </div>
+
+      <!-- Blocks Container -->
+      <div class="bb-blocks-container" id="blocks-container">
+        <!-- Blocks rendered by JS -->
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="js/blog-builder.js"></script>
+</body>
+</html>

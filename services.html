@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Treatments | Dr. Meera Sharma Skin & Hair Clinic</title>
+  <meta name="description" content="Explore 12+ dermatology treatments at Dr. Meera Sharma's clinic — acne, hair loss, PRP therapy, chemical peels, laser resurfacing, anti-ageing & more in Mumbai.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/populate-config.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 1. STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" data-config-text="clinicName">Dr. Meera Sharma</a>
+      <nav class="navbar__nav">
+        <ul class="navbar__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor.html">Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" data-config-href="whatsapp" class="btn btn--whatsapp btn--pill hide-on-mobile" target="_blank"><i
+            data-lucide="message-circle"></i> WhatsApp Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER -->
+  <section class="page-hero">
+    <div class="container" style="padding-top: 40px;">
+      <div class="breadcrumb" data-aos="fade-down"><a href="index.html">Home</a> / <span>Treatments</span></div>
+      <h1 class="page-hero__title" data-aos="fade-up">Our Treatments</h1>
+      <p class="page-hero__subtitle" data-aos="fade-up" data-aos-delay="100">Explore our comprehensive range of clinical
+        and aesthetic treatments designed for your unique skin and hair needs.</p>
+    </div>
+  </section>
+
+  <!-- MAIN LAYOUT -->
+  <section class="section bg-surface">
+    <div class="container services-page-layout">
+
+      <!-- Left: Main Content -->
+      <div class="services-main">
+        <!-- 3. FILTER BAR -->
+        <div class="services-filter-wrapper" data-aos="fade-up">
+          <div class="filter-bar" id="services-filter">
+            <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Skin">Skin</button>
+            <button class="filter-btn" data-filter="Hair">Hair</button>
+            <button class="filter-btn" data-filter="Laser">Laser</button>
+            <button class="filter-btn" data-filter="Anti-Ageing">Anti-Ageing</button>
+          </div>
+        </div>
+
+        <!-- 4. SERVICES GRID (12 Cards) -->
+        <div class="services-grid-12" id="services-grid">
+
+          <!-- Card 1 -->
+          <div class="service-detail-card" data-category="Skin" id="acne-treatment-mumbai" data-aos="fade-up">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="droplet"></i></div>
+              <span class="badge badge--primary">Skin</span>
+            </div>
+            <h3>Acne & Pimple Treatment</h3>
+            <p class="service-desc">Targeted treatment for all types of acne, from mild breakouts to severe cystic acne,
+              using advanced topicals and chemical peels.</p>
+            <div class="service-note"><strong>What to expect:</strong> Reduced active acne and prevention of new
+              breakouts.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 4-6 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book the Acne Treatment"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book the Acne Treatment">Book This Treatment</a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-detail-card" data-category="Hair" id="hair-loss-prp-mumbai" data-aos="fade-up"
+            data-aos-delay="50">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="wind"></i></div>
+              <span class="badge badge--primary">Hair</span>
+            </div>
+            <h3>Hair Loss & PRP Therapy</h3>
+            <p class="service-desc">Harness your body's healing factors with Platelet-Rich Plasma to stimulate hair
+              follicles, reduce hair fall, and promote regrowth.</p>
+            <div class="service-note"><strong>What to expect:</strong> Thicker hair density and reduced shedding over
+              time.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 6-8 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book the PRP Hair Therapy"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book the PRP Hair Therapy">Book This Treatment</a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-detail-card" data-category="Laser" id="laser-hair-removal-mumbai" data-aos="fade-up"
+            data-aos-delay="100">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="zap"></i></div>
+              <span class="badge badge--primary">Laser</span>
+            </div>
+            <h3>Laser Hair Removal</h3>
+            <p class="service-desc">Safe, painless, and permanent hair reduction using FDA-approved diode laser
+              technology calibrated for Indian skin tones.</p>
+            <div class="service-note"><strong>What to expect:</strong> Up to 90% permanent reduction in unwanted hair.
+            </div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 6-8 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Laser Hair Removal"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Laser Hair Removal">Book This Treatment</a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-detail-card" data-category="Anti-Ageing" id="botox-anti-ageing-mumbai" data-aos="fade-up"
+            data-aos-delay="150">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="sparkles"></i></div>
+              <span class="badge badge--primary">Anti-Ageing</span>
+            </div>
+            <h3>Anti-Ageing & Botox</h3>
+            <p class="service-desc">Smooth out fine lines, crow's feet, and forehead wrinkles with precise
+              neuromodulator injections for a natural, refreshed look.</p>
+            <div class="service-note"><strong>What to expect:</strong> Noticeable reduction in dynamic wrinkles within
+              days.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 1 Session (lasts 4-6 months)</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book an Anti-Ageing Consultation"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book an Anti-Ageing Consultation">Book This Treatment</a>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="service-detail-card" data-category="Skin" id="chemical-peels-mumbai" data-aos="fade-up">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="layers"></i></div>
+              <span class="badge badge--primary">Skin</span>
+            </div>
+            <h3>Chemical Peels</h3>
+            <p class="service-desc">Customized exfoliating solutions to remove dead skin cells, clear pores, and fade
+              deep pigmentation and acne marks.</p>
+            <div class="service-note"><strong>What to expect:</strong> Mild peeling followed by a radiant, glowing
+              complexion.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 3-5 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book a Chemical Peel"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book a Chemical Peel">Book This Treatment</a>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="service-detail-card" data-category="Laser" id="laser-skin-resurfacing-mumbai" data-aos="fade-up"
+            data-aos-delay="50">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="crosshair"></i></div>
+              <span class="badge badge--primary">Laser</span>
+            </div>
+            <h3>Laser Skin Resurfacing</h3>
+            <p class="service-desc">Fractional laser therapy to treat acne scars, large pores, and uneven skin texture
+              by stimulating deep collagen production.</p>
+            <div class="service-note"><strong>What to expect:</strong> Smoother texture and significant scar reduction.
+            </div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 4-6 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Laser Skin Resurfacing"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Laser Skin Resurfacing">Book This Treatment</a>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="service-detail-card" data-category="Skin" id="skin-brightening-mumbai" data-aos="fade-up"
+            data-aos-delay="100">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="sun"></i></div>
+              <span class="badge badge--primary">Skin</span>
+            </div>
+            <h3>Skin Brightening</h3>
+            <p class="service-desc">Advanced medical facials and IV therapies infused with antioxidants to combat
+              dullness and bring out your natural glow.</p>
+            <div class="service-note"><strong>What to expect:</strong> Instant hydration and a lasting, luminous glow.
+            </div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 1-3 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Skin Brightening"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Skin Brightening">Book This Treatment</a>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="service-detail-card" data-category="Hair" id="dandruff-treatment-mumbai" data-aos="fade-up"
+            data-aos-delay="150">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="cloud-snow"></i></div>
+              <span class="badge badge--primary">Hair</span>
+            </div>
+            <h3>Dandruff & Scalp Care</h3>
+            <p class="service-desc">Clinical treatment for stubborn dandruff, seborrheic dermatitis, and itchy scalp
+              using targeted medicated protocols.</p>
+            <div class="service-note"><strong>What to expect:</strong> A clean, flake-free, and healthy scalp
+              environment.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 2-4 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Dandruff Treatment"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Dandruff Treatment">Book This Treatment</a>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="service-detail-card" data-category="Anti-Ageing" id="dermal-fillers-mumbai" data-aos="fade-up">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="smile"></i></div>
+              <span class="badge badge--primary">Anti-Ageing</span>
+            </div>
+            <h3>Dermal Fillers</h3>
+            <p class="service-desc">Restore lost facial volume, enhance lip shape, and contour cheeks/jawline using
+              safe, hyaluronic acid-based fillers.</p>
+            <div class="service-note"><strong>What to expect:</strong> Immediate lifting and contouring effects.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 1 Session (lasts 9-18 months)</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Dermal Fillers"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Dermal Fillers">Book This Treatment</a>
+          </div>
+
+          <!-- Card 10 -->
+          <div class="service-detail-card" data-category="Skin" id="dark-circles-treatment-mumbai" data-aos="fade-up"
+            data-aos-delay="50">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="eye"></i></div>
+              <span class="badge badge--primary">Skin</span>
+            </div>
+            <h3>Dark Circles Treatment</h3>
+            <p class="service-desc">A combination approach utilizing mild peels, under-eye fillers, and lasers to reduce
+              pigmentation and hollows under the eyes.</p>
+            <div class="service-note"><strong>What to expect:</strong> Brighter, less tired-looking under-eye area.
+            </div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 3-5 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Dark Circles Treatment"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Dark Circles Treatment">Book This Treatment</a>
+          </div>
+
+          <!-- Card 11 -->
+          <div class="service-detail-card" data-category="Laser" id="tattoo-removal-mumbai" data-aos="fade-up"
+            data-aos-delay="100">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="scissors"></i></div>
+              <span class="badge badge--primary">Laser</span>
+            </div>
+            <h3>Tattoo Removal</h3>
+            <p class="service-desc">Effectively fade and remove unwanted tattoos with our advanced Q-switched Nd:YAG
+              laser technology, safe for all skin colors.</p>
+            <div class="service-note"><strong>What to expect:</strong> Gradual fading of tattoo ink without scarring.
+            </div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 6-10 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Tattoo Removal"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Tattoo Removal">Book This Treatment</a>
+          </div>
+
+          <!-- Card 12 -->
+          <div class="service-detail-card" data-category="Skin" id="pigmentation-melasma-mumbai" data-aos="fade-up"
+            data-aos-delay="150">
+            <div class="service-detail-header">
+              <div class="service-icon"><i data-lucide="activity"></i></div>
+              <span class="badge badge--primary">Skin</span>
+            </div>
+            <h3>Melasma & Pigmentation</h3>
+            <p class="service-desc">Target stubborn melasma, freckles, and sun spots with our specialized protocols
+              combining laser toning and depigmenting peels.</p>
+            <div class="service-note"><strong>What to expect:</strong> Evens out skin tone and significantly lightens
+              patches.</div>
+            <div class="service-sessions"><i data-lucide="clock"></i> 5-8 Sessions needed</div>
+            <a href="#" data-config-href="whatsapp" data-wa-text="I want to book Pigmentation Treatment"
+              class="btn btn--whatsapp btn--full mt-4" target="_blank" data-config-href="whatsapp" data-wa-text="I want to book Pigmentation Treatment">Book This Treatment</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 6. SIDEBAR STICKY -->
+      <aside class="services-sidebar" data-aos="fade-left">
+        <div class="sticky-quiz-card">
+          <div class="sticky-quiz-icon"><i data-lucide="help-circle"></i></div>
+          <h3>Not sure which treatment?</h3>
+          <p>Take our interactive skin & hair quiz to get a personalised treatment recommendation in 2 minutes.</p>
+          <a href="index.html#quiz" class="btn btn--primary btn--full mt-4"
+            style="background: white; color: var(--primary);">Take the Quiz</a>
+        </div>
+        <div class="sticky-contact-card mt-6">
+          <h3>Need Help?</h3>
+          <p>Call us directly for assistance.</p>
+          <a href="#" data-config-href="phone" class="btn btn--outline btn--full mt-4"><i data-lucide="phone"></i> <span data-config-text="phone">+91 98765 43210</span></a>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- 18. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Dr. Meera Sharma</h3>
+          <p>Mumbai's Most Trusted Skin Specialist</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram" data-config-href="instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" aria-label="Facebook" data-config-href="facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" aria-label="YouTube" data-config-href="youtube"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#acne-treatment-mumbai">Acne Treatment</a></li>
+            <li><a href="services.html#hair-loss-prp-mumbai">Hair Loss</a></li>
+            <li><a href="services.html#laser-hair-removal-mumbai">Laser</a></li>
+            <li><a href="services.html#pigmentation-melasma-mumbai">Pigmentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="doctor.html">About Doctor</a></li>
+            <li><a href="gallery.html">Results & Gallery</a></li>
+            <li><a href="blog.html">Skin Care Blog</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i data-lucide="map-pin"></i> <span data-config-text="area">Bandra West</span>, <span data-config-text="city">Mumbai</span></li>
+            <li><i data-lucide="phone"></i> <span data-config-text="phone">+91 98765 43210</span></li>
+            <li><i data-lucide="mail"></i> <span data-config-text="email">hello@drmeera.in</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr. Meera Sharma Clinic. All rights reserved.</p>
+        <p>Made with ❤️ in Mumbai</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    lucide.createIcons();
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Sticky Navbar & Mobile Menu
+    const navbar = document.getElementById('navbar');
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Services Filter Logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const serviceCards = document.querySelectorAll('.service-detail-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Remove active from all
+        filterBtns.forEach(b => b.classList.remove('filter-btn--active'));
+        // Add active to clicked
+        btn.classList.add('filter-btn--active');
+
+        const filterValue = btn.getAttribute('data-filter');
+
+        serviceCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.style.display = 'block';
+            setTimeout(() => {
+              card.style.opacity = '1';
+              card.style.transform = 'translateY(0)';
+            }, 10);
+          } else {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(10px)';
+            setTimeout(() => {
+              card.style.display = 'none';
+            }, 300);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>

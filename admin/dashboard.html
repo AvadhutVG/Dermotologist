@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Dashboard | Dr. Meera Sharma</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../css/admin.css">
+  
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="admin-dashboard">
+
+  <!-- PASSWORD GATE -->
+  <div id="password-gate" class="password-overlay">
+    <div class="password-box">
+      <i data-lucide="lock" style="width: 48px; height: 48px; color: #3b82f6; margin-bottom: 16px;"></i>
+      <h2 style="margin: 0 0 8px 0; color:#0f172a;">Admin Access</h2>
+      <p style="color:#64748b; margin:0 0 24px 0;">Please enter the password to view your analytics.</p>
+      <input type="password" id="admin-pass" placeholder="Password" onkeypress="if(event.key==='Enter') checkPassword()">
+      <button onclick="checkPassword()" style="width:100%; padding: 14px; background:#3b82f6; color:white; border:none; border-radius:8px; font-size:16px; font-weight:600; cursor:pointer;">View Dashboard</button>
+      <p id="pass-error" style="color: #ef4444; display: none; margin-top: 16px; font-size: 14px;">Incorrect password.</p>
+    </div>
+  </div>
+
+  <div class="dashboard-container">
+    
+    <!-- 1. HEADER -->
+    <header class="dash-header">
+      <div class="dash-header-titles">
+        <h1>Dr. Meera Sharma Skin & Hair Clinic</h1>
+        <p>Performance Dashboard — <strong style="color:#0f172a;">Week of <span id="current-week-date"></span></strong></p>
+      </div>
+      <div class="dash-header-meta">
+        <div style="display:flex; align-items:center; gap:6px;"><i data-lucide="refresh-cw" style="width:14px; height:14px;"></i> Last updated: Just now</div>
+        <a href="../index.html" style="color:#3b82f6; text-decoration:none; font-weight:600; margin-top:8px; display:inline-block;">&larr; View Website</a>
+      </div>
+    </header>
+
+    <!-- 9. AI INSIGHT (Prominent) -->
+    <div class="ai-insight-card">
+      <div class="ai-insight-header">
+        <div style="background:white; width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:#3b82f6;"><i data-lucide="sparkles"></i></div>
+        <h3>Dr. Meera, here's what your data says this week:</h3>
+      </div>
+      <p class="ai-insight-body">
+        "Your <strong>Acne Treatment page</strong> saw a 3x increase in visitors this week, likely driven by the recent weather changes. However, enquiries from that page are low. Consider adding a new before/after photo of cystic acne to that page to build trust and convert more visitors into bookings."
+      </p>
+    </div>
+
+    <!-- 2. TOP STATS ROW -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-header">
+          <span class="stat-title">Total Visitors</span>
+          <div class="stat-icon"><i data-lucide="users"></i></div>
+        </div>
+        <div class="stat-value">1,452</div>
+        <div class="stat-trend trend-up"><i data-lucide="trending-up" style="width:16px; height:16px;"></i> +12.5% vs last week</div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-header">
+          <span class="stat-title">New Enquiries</span>
+          <div class="stat-icon" style="background:#f0fdf4; color:#10b981;"><i data-lucide="message-square"></i></div>
+        </div>
+        <div class="stat-value">64</div>
+        <div class="stat-trend trend-up"><i data-lucide="trending-up" style="width:16px; height:16px;"></i> +8% vs last week</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <span class="stat-title">Most Viewed Service</span>
+          <div class="stat-icon" style="background:#fefce8; color:#eab308;"><i data-lucide="eye"></i></div>
+        </div>
+        <div class="stat-value" style="font-size:24px; padding: 4px 0;">Acne Treatment</div>
+        <div class="stat-trend" style="color:#64748b;">420 page views</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-header">
+          <span class="stat-title">Revenue Opportunity</span>
+          <div class="stat-icon" style="background:#fdf2f8; color:#ec4899;"><i data-lucide="indian-rupee"></i></div>
+        </div>
+        <div class="stat-value">₹51,200</div>
+        <div class="stat-trend" style="color:#64748b;">Based on 64 leads × ₹800 fee</div>
+      </div>
+    </div>
+
+    <div class="dash-grid-2">
+      <!-- 3. VISITOR CHART -->
+      <div class="dash-panel">
+        <h3 class="panel-title">Website Visitors (This Week)</h3>
+        <div class="chart-container">
+          <canvas id="visitorChart"></canvas>
+        </div>
+      </div>
+
+      <!-- 4. WHERE VISITORS CAME FROM -->
+      <div class="dash-panel">
+        <h3 class="panel-title">Traffic Sources</h3>
+        <div class="chart-container" style="height:250px; display:flex; justify-content:center;">
+          <canvas id="sourceChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash-grid-half">
+      <!-- 10. ACTION ITEMS -->
+      <div class="dash-panel">
+        <h3 class="panel-title">Suggested Action Items</h3>
+        <div class="action-list">
+          <div class="action-item">
+            <div class="action-check" onclick="this.classList.toggle('done')"><i data-lucide="check" style="width:14px; height:14px;"></i></div>
+            <div class="action-content">
+              <h4>Update Acne Page <span class="impact-badge impact-high">High Impact</span></h4>
+              <p>Add 2 new before/after photos to the acne treatment gallery.</p>
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-check" onclick="this.classList.toggle('done')"><i data-lucide="check" style="width:14px; height:14px;"></i></div>
+            <div class="action-content">
+              <h4>Reply to WhatsApp <span class="impact-badge impact-high">High Impact</span></h4>
+              <p>You have 12 unanswered WhatsApp enquiries from this weekend.</p>
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-check" onclick="this.classList.toggle('done')"><i data-lucide="check" style="width:14px; height:14px;"></i></div>
+            <div class="action-content">
+              <h4>Share New Blog <span class="impact-badge impact-medium">Medium Impact</span></h4>
+              <p>Post the new "Humidity & Skin" blog link to your Instagram story.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. WHATSAPP & 6. DEVICE BREAKDOWN -->
+      <div style="display:flex; flex-direction:column; gap:24px;">
+        <div class="dash-panel">
+          <h3 class="panel-title">WhatsApp Activity</h3>
+          <div style="display:flex; align-items:center; gap:16px;">
+            <div style="width:64px; height:64px; background:#f0fdf4; border-radius:12px; display:flex; align-items:center; justify-content:center; color:#10b981;">
+              <i data-lucide="message-circle" style="width:32px; height:32px;"></i>
+            </div>
+            <div>
+              <div style="font-size:28px; font-weight:700; color:#0f172a;">48 Clicks</div>
+              <p style="margin:0; color:#64748b; font-size:14px;">Peak time: <strong>Tuesday 11:00 AM</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="dash-panel">
+          <h3 class="panel-title">Devices Used</h3>
+          <div class="device-bar">
+            <div class="device-mobile" title="Mobile: 65%"></div>
+            <div class="device-desktop" title="Desktop: 25%"></div>
+            <div class="device-tablet" title="Tablet: 10%"></div>
+          </div>
+          <div class="device-legend">
+            <div class="legend-item"><div class="legend-dot" style="background:#3b82f6;"></div> Mobile (65%)</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#10b981;"></div> Desktop (25%)</div>
+            <div class="legend-item"><div class="legend-dot" style="background:#f59e0b;"></div> Tablet (10%)</div>
+          </div>
+          <p style="margin:12px 0 0 0; font-size:13px; color:#64748b;"><strong>65%</strong> of your patients browse on their phones.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. TOP PAGES & 11. MONTHLY TREND -->
+    <div class="dash-grid-2">
+      <!-- Top Pages -->
+      <div class="dash-panel">
+        <h3 class="panel-title">Top Pages This Week</h3>
+        <div class="dash-table-wrapper">
+          <table class="dash-table">
+            <thead>
+              <tr>
+                <th>Page Name</th>
+                <th>Visitors</th>
+                <th>Avg. Time</th>
+                <th>Enquiries Generated</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Homepage</strong></td>
+                <td>845</td>
+                <td>1m 45s</td>
+                <td>12</td>
+              </tr>
+              <tr>
+                <td><strong>Acne Treatment</strong></td>
+                <td>420</td>
+                <td>2m 10s</td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td><strong>Doctor Profile</strong></td>
+                <td>310</td>
+                <td>3m 05s</td>
+                <td>18</td>
+              </tr>
+              <tr>
+                <td><strong>Booking Page</strong></td>
+                <td>156</td>
+                <td>4m 20s</td>
+                <td>26</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Monthly Trend -->
+      <div class="dash-panel">
+        <h3 class="panel-title">Monthly Trend</h3>
+        <div class="chart-container">
+          <canvas id="monthlyChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. ENQUIRY LOG -->
+    <div class="dash-panel">
+      <h3 class="panel-title">Recent Enquiries (Last 10)</h3>
+      <div class="dash-table-wrapper">
+        <table class="dash-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Patient Name</th>
+              <th>Phone</th>
+              <th>Main Concern</th>
+              <th>Source</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="enquiry-log-body">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

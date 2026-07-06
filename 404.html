@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Dr. Meera Sharma Clinic</title>
+  <meta name="description" content="The page you're looking for doesn't exist. Return to Dr. Meera Sharma's Skin & Hair Clinic homepage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--sp-6);
+      background: linear-gradient(135deg, var(--surface) 0%, #eff6ff 100%);
+    }
+    .error-content { max-width: 520px; }
+    .error-code {
+      font-size: 120px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: var(--sp-4);
+      opacity: 0.15;
+    }
+    .error-title {
+      font-size: var(--text-3xl);
+      font-weight: 800;
+      margin-bottom: var(--sp-4);
+    }
+    .error-desc {
+      color: var(--text-secondary);
+      font-size: var(--text-lg);
+      margin-bottom: var(--sp-8);
+    }
+    .error-actions {
+      display: flex;
+      gap: var(--sp-4);
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+  <script src="js/config.js"></script>
+  <script src="js/populate-config.js" defer></script>
+</head>
+<body>
+  <div class="error-page">
+    <div class="error-content">
+      <div class="error-code">404</div>
+      <h1 class="error-title">Page Not Found</h1>
+      <p class="error-desc">Sorry, the page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+      <div class="error-actions">
+        <a href="index.html" class="btn btn--primary">Go to Homepage</a>
+        <a href="booking.html" class="btn btn--outline">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

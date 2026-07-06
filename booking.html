@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment | Dr. Meera Sharma Skin Clinic</title>
+  <meta name="description"
+    content="Book your dermatology appointment with Dr. Meera Sharma in Bandra, Mumbai. Online scheduling, WhatsApp booking & pre-visit intake form available.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/populate-config.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 1. STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" data-config-text="clinicName">Dr. Meera Sharma</a>
+      <nav class="navbar__nav">
+        <ul class="navbar__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor.html">Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" data-config-href="whatsapp" class="btn btn--whatsapp btn--pill hide-on-mobile" target="_blank"
+          data-config-href="whatsapp"><i data-lucide="message-circle"></i> WhatsApp Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER -->
+  <section class="page-hero bg-surface" style="padding-top: 120px;">
+    <div class="container">
+      <div class="breadcrumb" data-aos="fade-down"><a href="index.html">Home</a> / <span>Book</span></div>
+      <h1 class="page-hero__title" data-aos="fade-up">Book Your Appointment</h1>
+      <p class="page-hero__subtitle" data-aos="fade-up" data-aos-delay="100">Choose your preferred way to book a
+        consultation with Dr. Sharma.</p>
+    </div>
+  </section>
+
+  <!-- 3. BOOKING OPTIONS (Side by Side) -->
+  <section class="section">
+    <div class="container">
+      <div class="booking-options-grid">
+
+        <!-- Option A: Calendly -->
+        <div class="booking-card" data-aos="fade-right">
+          <div class="booking-card-header">
+            <i data-lucide="calendar"></i>
+            <h3>Option A: Online Booking</h3>
+          </div>
+          <p class="booking-card-desc">Select your preferred date and time instantly from our live calendar.</p>
+          <!-- Calendly inline widget begin -->
+          <div class="calendly-inline-widget"
+            data-url="" data-config-calendly
+            style="min-width:320px;height:700px;"></div>
+          <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+          <!-- Calendly inline widget end -->
+        </div>
+
+        <!-- Option B: WhatsApp -->
+        <div class="booking-card booking-card--whatsapp" data-aos="fade-left">
+          <div class="booking-card-header">
+            <i data-lucide="message-circle"></i>
+            <h3>Option B: WhatsApp Booking</h3>
+          </div>
+          <p class="booking-card-desc">Prefer to chat? Send us a quick message to check availability.</p>
+          <div class="wa-buttons-grid">
+            <a href="#" data-config-href="whatsapp" data-wa-text="Hi! I would like to book a New Patient Appointment."
+              class="wa-action-btn" target="_blank">
+              <strong>New Patient</strong>
+              <span>First-time consultation</span>
+            </a>
+            <a href="#" data-config-href="whatsapp" data-wa-text="Hi! I need to book a Follow-up Visit."
+              class="wa-action-btn" target="_blank">
+              <strong>Follow-up Visit</strong>
+              <span>Review & ongoing treatment</span>
+            </a>
+            <a href="#" data-config-href="whatsapp" data-wa-text="Hi! I have a Query about a treatment."
+              class="wa-action-btn" target="_blank">
+              <strong>Treatment Query</strong>
+              <span>Ask about cost or process</span>
+            </a>
+            <a href="#" data-config-href="whatsapp" data-wa-text="Urgent: I need an Emergency Appointment!"
+              class="wa-action-btn wa-action-btn--urgent" target="_blank">
+              <strong>Emergency / Urgent</strong>
+              <span>Sudden allergy or reaction</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PRE-APPOINTMENT INTAKE FORM -->
+  <section class="section bg-surface">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Save Time</span>
+        <h2 class="section-title">Pre-Appointment Intake Form</h2>
+        <p class="section-subtitle">Fill this out before your visit so Dr. Sharma can review your history in advance.
+        </p>
+      </div>
+
+      <div class="intake-form-wrapper" data-aos="fade-up" data-aos-delay="100">
+        <form class="intake-form" action="https://formspree.io/f/PLACEHOLDER" data-config-action="formspreeId"
+          method="POST" enctype="multipart/form-data">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="age">Age *</label>
+              <input type="number" id="age" name="age" class="form-input" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="concern">Main Concern (Select one) *</label>
+              <select id="concern" name="concern" class="form-input" required>
+                <option value="">-- Choose Category --</option>
+                <option value="Acne/Pimples">Acne / Pimples</option>
+                <option value="Acne Scars">Acne Scars</option>
+                <option value="Hair Fall/Loss">Hair Fall / Hair Loss</option>
+                <option value="Pigmentation/Melasma">Pigmentation / Melasma</option>
+                <option value="Dark Circles">Dark Circles</option>
+                <option value="Dandruff/Scalp Issue">Dandruff / Scalp Issue</option>
+                <option value="Anti-Ageing (Wrinkles)">Anti-Ageing (Wrinkles)</option>
+                <option value="Laser Hair Removal">Laser Hair Removal</option>
+                <option value="Tattoo Removal">Tattoo Removal</option>
+                <option value="Skin Allergy/Rash">Skin Allergy / Rash</option>
+                <option value="Skin Brightening">Skin Brightening</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="duration">How long have you had it?</label>
+              <select id="duration" name="duration" class="form-input">
+                <option value="">-- Select Duration --</option>
+                <option value="Less than 1 month">Less than 1 month</option>
+                <option value="1-6 months">1 - 6 months</option>
+                <option value="6-12 months">6 - 12 months</option>
+                <option value="More than 1 year">More than 1 year</option>
+                <option value="Many years">Many years</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="previous_treatments">Previous treatments tried (if any)</label>
+            <textarea id="previous_treatments" name="previous_treatments" class="form-input" rows="2"
+              placeholder="Creams, pills, home remedies, lasers..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="medications">Current medications & allergies</label>
+            <textarea id="medications" name="medications" class="form-input" rows="2"
+              placeholder="List any ongoing medicines or known allergies..."></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="photo">Upload Photo of Concern (Optional)</label>
+              <input type="file" id="photo" name="photo" class="form-input" accept="image/*">
+              <small class="form-hint">Max size: 5MB. Clear, well-lit photos only.</small>
+            </div>
+            <div class="form-group">
+              <label for="datetime">Preferred Date & Time</label>
+              <input type="datetime-local" id="datetime" name="datetime" class="form-input">
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full mt-4">Submit Intake Form</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRE-VISIT INFO & FAQ -->
+  <section class="section">
+    <div class="container pre-visit-grid">
+
+      <!-- Pre-visit Info -->
+      <div class="pre-visit-info" data-aos="fade-right">
+        <h2 class="section-title">Pre-Visit Information</h2>
+
+        <div class="info-box">
+          <i data-lucide="check-circle" class="info-icon"></i>
+          <div>
+            <h4>What to bring</h4>
+            <p>Please carry a valid photo ID. If you have previous doctor prescriptions, lab reports, or skincare
+              products you are currently using, bring them along.</p>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <i data-lucide="clock" class="info-icon"></i>
+          <div>
+            <h4>What to expect</h4>
+            <p>A new patient consultation usually lasts 15-20 minutes. Dr. Sharma will assess your skin/hair, discuss
+              medical history, and provide a tailored treatment plan.</p>
+          </div>
+        </div>
+
+        <div class="info-box">
+          <i data-lucide="alert-circle" class="info-icon"></i>
+          <div>
+            <h4>Cancellation Policy</h4>
+            <p>If you need to reschedule or cancel, please notify us at least 24 hours in advance. No-shows may be
+              subject to a cancellation fee.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="booking-faq" data-aos="fade-left">
+        <h2 class="section-title">Booking FAQ</h2>
+
+        <div class="faq-container" style="max-width: 100%;">
+          <div class="faq-item">
+            <button class="faq-question">Do I need to bring anything? <i data-lucide="chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>Yes, bring any previous prescriptions, reports, and photos of the products you are using on your face
+                or scalp.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Can I reschedule my appointment? <i data-lucide="chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>Absolutely. You can reschedule online via your Calendly email link, or by sending us a message on
+                WhatsApp at least 24 hours prior.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Is the consultation fee refundable? <i data-lucide="chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>The consultation fee is generally non-refundable once paid. If you cancel 24 hours in advance, we can
+                hold the credit for your next visit.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Do you accept insurance? <i data-lucide="chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>Cosmetic and aesthetic treatments are generally not covered by insurance. However, some clinical
+                dermatology procedures might be. We can provide a receipt for you to claim if applicable.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 18. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Dr. Meera Sharma</h3>
+          <p>Mumbai's Most Trusted Skin Specialist</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram" data-config-href="instagram"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg></a>
+            <a href="#" aria-label="Facebook" data-config-href="facebook"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg></a>
+            <a href="#" aria-label="YouTube" data-config-href="youtube"><svg width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#acne-treatment-mumbai">Acne Treatment</a></li>
+            <li><a href="services.html#hair-loss-prp-mumbai">Hair Loss</a></li>
+            <li><a href="services.html#laser-hair-removal-mumbai">Laser</a></li>
+            <li><a href="services.html#pigmentation-melasma-mumbai">Pigmentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="doctor.html">About Doctor</a></li>
+            <li><a href="gallery.html">Results & Gallery</a></li>
+            <li><a href="blog.html">Skin Care Blog</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i data-lucide="map-pin"></i> <span data-config-text="area">Bandra West</span>, <span
+                data-config-text="city">Mumbai</span></li>
+            <li><i data-lucide="phone"></i> <span data-config-text="phone">+91 98765 43210</span></li>
+            <li><i data-lucide="mail"></i> <span data-config-text="email">hello@drmeera.in</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr. Meera Sharma Clinic. All rights reserved.</p>
+        <p>Made with ❤️ in Mumbai</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    lucide.createIcons();
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Sticky Navbar & Mobile Menu
+    const navbar = document.getElementById('navbar');
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // FAQ Accordion
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(q => {
+      q.addEventListener('click', () => {
+        const item = q.parentElement;
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+
+</html>

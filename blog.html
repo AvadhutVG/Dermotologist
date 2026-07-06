@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dermatology Blog | Dr. Meera Sharma Skin Clinic</title>
+  <meta name="description"
+    content="Expert skin & hair care articles by Dr. Meera Sharma. Tips on acne, hair loss, pigmentation, skincare ingredients & Mumbai-specific skin concerns.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/populate-config.js" defer></script>
+</head>
+
+<body>
+
+  <!-- 1. STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" data-config-text="clinicName">Dr. Meera Sharma</a>
+      <nav class="navbar__nav">
+        <ul class="navbar__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor.html">Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" data-config-href="whatsapp" class="btn btn--whatsapp btn--pill hide-on-mobile" target="_blank"
+          data-config-href="whatsapp"><i data-lucide="message-circle"></i> WhatsApp Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. HERO BANNER -->
+  <section class="page-hero bg-surface" style="padding-top: 120px;">
+    <div class="container">
+      <div class="breadcrumb" data-aos="fade-down"><a href="index.html">Home</a> / <span>Blog</span></div>
+      <h1 class="page-hero__title" data-aos="fade-up">Skin & Hair Care Insights</h1>
+      <p class="page-hero__subtitle" data-aos="fade-up" data-aos-delay="100">Read the latest tips, treatment guides, and
+        science-backed skincare advice directly from Dr. Sharma.</p>
+    </div>
+  </section>
+
+  <!-- 3. MAIN BLOG SECTION -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Blog Toolbar (Search + Filter) -->
+      <div class="blog-toolbar" data-aos="fade-up">
+        <div class="filter-bar" id="blog-filter">
+          <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Skin">Skin</button>
+          <button class="filter-btn" data-filter="Hair">Hair</button>
+          <button class="filter-btn" data-filter="Treatments">Treatments</button>
+          <button class="filter-btn" data-filter="Lifestyle">Lifestyle</button>
+        </div>
+
+        <div class="blog-search">
+          <i data-lucide="search"></i>
+          <input type="text" id="blog-search-input" placeholder="Search articles...">
+        </div>
+      </div>
+
+      <!-- Blog Grid (6 Cards) -->
+      <div class="blog-grid" id="blog-grid">
+
+        <!-- Post 1 -->
+        <article class="blog-card" data-category="Skin" data-aos="fade-up">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary">Skin</span>
+              <span><i data-lucide="calendar"></i> May 12, 2026</span>
+              <span><i data-lucide="clock"></i> 5 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=humidity-skin-damage-mumbai">Why Mumbai's humidity is
+                destroying your skin — and what to do about it</a></h3>
+            <p class="blog-excerpt">The sticky coastal weather can wreak havoc on your pores, leading to fungal acne,
+              dullness, and severe oiliness. Here's how to adjust your daily skincare routine.</p>
+            <a href="blog-post.html?id=humidity-skin-damage-mumbai" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="blog-card" data-category="Skin" data-aos="fade-up" data-aos-delay="50">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary">Skin</span>
+              <span><i data-lucide="calendar"></i> Apr 28, 2026</span>
+              <span><i data-lucide="clock"></i> 6 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=adult-acne-causes-treatment">Acne at 30: Why it happens
+                and how to treat it for Indian skin</a></h3>
+            <p class="blog-excerpt">Adult hormonal acne is incredibly common but deeply frustrating. Discover the root
+              causes behind those painful jawline breakouts and the best clinical treatments to clear them up.</p>
+            <a href="blog-post.html?id=adult-acne-causes-treatment" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="blog-card" data-category="Hair" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary" style="background-color: #2c3e50;">Hair</span>
+              <span><i data-lucide="calendar"></i> Mar 15, 2026</span>
+              <span><i data-lucide="clock"></i> 7 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=prp-vs-minoxidil-hair-loss">PRP hair treatment vs
+                minoxidil — what actually works for Indian hair loss</a></h3>
+            <p class="blog-excerpt">Confused between topical solutions and in-clinic treatments? We break down the
+              science behind PRP therapy and Minoxidil to see which delivers better, long-lasting hair growth.</p>
+            <a href="blog-post.html?id=prp-vs-minoxidil-hair-loss" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article class="blog-card" data-category="Treatments" data-aos="fade-up">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary" style="background-color: #8e44ad;">Treatments</span>
+              <span><i data-lucide="calendar"></i> Feb 02, 2026</span>
+              <span><i data-lucide="clock"></i> 8 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=chemical-peel-vs-laser-indian-skin">Chemical peel vs
+                laser: Which is safer for darker Indian skin tones</a></h3>
+            <p class="blog-excerpt">Not all lasers and peels are created equal. When dealing with melanin-rich skin,
+              it's crucial to choose the right exfoliation method to avoid post-inflammatory hyperpigmentation.</p>
+            <a href="blog-post.html?id=chemical-peel-vs-laser-indian-skin" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 5 -->
+        <article class="blog-card" data-category="Lifestyle" data-aos="fade-up" data-aos-delay="50">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary" style="background-color: #16a085;">Lifestyle</span>
+              <span><i data-lucide="calendar"></i> Jan 20, 2026</span>
+              <span><i data-lucide="clock"></i> 4 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=find-dermatologist-mumbai">How to find the best
+                dermatologist in your area in Mumbai</a></h3>
+            <p class="blog-excerpt">From checking board certifications to analyzing patient reviews, here is a
+              comprehensive checklist to help you choose the right skin specialist for your specific aesthetic goals.
+            </p>
+            <a href="blog-post.html?id=find-dermatologist-mumbai" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 6 -->
+        <article class="blog-card" data-category="Skin" data-aos="fade-up" data-aos-delay="100">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary">Skin</span>
+              <span><i data-lucide="calendar"></i> Dec 10, 2025</span>
+              <span><i data-lucide="clock"></i> 5 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=skincare-ingredients-that-work">10 skincare ingredients
+                that actually work (dermatologist approved)</a></h3>
+            <p class="blog-excerpt">Cut through the marketing noise. We review the top 10 active ingredients, from
+              Retinol to Niacinamide, that have strong clinical evidence supporting their anti-ageing and brightening
+              claims.</p>
+            <a href="blog-post.html?id=skincare-ingredients-that-work" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Post 7 -->
+        <article class="blog-card" data-category="Skin" data-aos="fade-up" data-aos-delay="50">
+          <div class="blog-thumbnail-placeholder"></div>
+          <div class="blog-card-content">
+            <div class="blog-meta">
+              <span class="badge badge--primary" style="background-color: #8e44ad;">Skin</span>
+              <span><i data-lucide="calendar"></i> May 16, 2025</span>
+              <span><i data-lucide="clock"></i> 6 min read</span>
+            </div>
+            <h3 class="blog-title"><a href="blog-post.html?id=anti-aging-wrinkles-mumbai-skin">Why You're Aging Faster
+                in Mumbai — And How To Slow It Down</a></h3>
+            <p class="blog-excerpt">Mumbai's harsh sun, pollution, and humidity are ageing your skin faster than your
+              birthday candles. Here is what science says you can do about it.</p>
+            <a href="blog-post.html?id=anti-aging-wrinkles-mumbai-skin" class="blog-read-more">Read More <i
+                data-lucide="arrow-right"></i></a>
+          </div>
+        </article>
+
+        <div id="no-results" class="no-results">
+          <i data-lucide="search-x" style="width: 48px; height: 48px; margin-bottom: 16px; opacity: 0.5;"></i>
+          <h3>No articles found</h3>
+          <p>Try adjusting your search or category filter.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. NEWSLETTER CTA -->
+  <section class="section bg-surface">
+    <div class="container text-center">
+      <div class="cta-box" data-aos="zoom-in"
+        style="max-width: 800px; margin: 0 auto; background: var(--bg); border: 1px solid var(--border); color: var(--text-primary);">
+        <h2 style="color: var(--primary);">Get Expert Skin Tips Weekly</h2>
+        <p style="color: var(--text-secondary); max-width: 500px;">Join our newsletter to receive dermatologist-approved
+          skincare routines, product reviews, and exclusive clinic offers directly to your inbox.</p>
+        <form action="#" class="newsletter-form mt-6"
+          style="display: flex; gap: var(--sp-2); max-width: 500px; margin: var(--sp-6) auto 0;">
+          <input type="email" placeholder="Your Email Address" class="form-input" style="flex: 1;" required>
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 18. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Dr. Meera Sharma</h3>
+          <p>Mumbai's Most Trusted Skin Specialist</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram" data-config-href="instagram"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg></a>
+            <a href="#" aria-label="Facebook" data-config-href="facebook"><svg width="24" height="24"
+                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg></a>
+            <a href="#" aria-label="YouTube" data-config-href="youtube"><svg width="24" height="24" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                </path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#acne-treatment-mumbai">Acne Treatment</a></li>
+            <li><a href="services.html#hair-loss-prp-mumbai">Hair Loss</a></li>
+            <li><a href="services.html#laser-hair-removal-mumbai">Laser</a></li>
+            <li><a href="services.html#pigmentation-melasma-mumbai">Pigmentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="doctor.html">About Doctor</a></li>
+            <li><a href="gallery.html">Results & Gallery</a></li>
+            <li><a href="blog.html">Skin Care Blog</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i data-lucide="map-pin"></i> <span data-config-text="area">Bandra West</span>, <span
+                data-config-text="city">Mumbai</span></li>
+            <li><i data-lucide="phone"></i> <span data-config-text="phone">+91 98765 43210</span></li>
+            <li><i data-lucide="mail"></i> <span data-config-text="email">hello@drmeera.in</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dr. Meera Sharma Clinic. All rights reserved.</p>
+        <p>Made with ❤️ in Mumbai</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    lucide.createIcons();
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Sticky Navbar & Mobile Menu
+    const navbar = document.getElementById('navbar');
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Blog Filter & Search Logic
+    const filterBtns = document.querySelectorAll('#blog-filter .filter-btn');
+    const searchInput = document.getElementById('blog-search-input');
+    const blogCards = document.querySelectorAll('.blog-card');
+    const noResults = document.getElementById('no-results');
+
+    function filterBlogs() {
+      const activeFilter = document.querySelector('#blog-filter .filter-btn--active').getAttribute('data-filter');
+      const searchQuery = searchInput.value.toLowerCase();
+      let visibleCount = 0;
+
+      blogCards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        const title = card.querySelector('.blog-title').innerText.toLowerCase();
+        const excerpt = card.querySelector('.blog-excerpt').innerText.toLowerCase();
+
+        const matchesFilter = activeFilter === 'all' || category === activeFilter;
+        const matchesSearch = title.includes(searchQuery) || excerpt.includes(searchQuery);
+
+        if (matchesFilter && matchesSearch) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (visibleCount === 0) {
+        noResults.style.display = 'block';
+      } else {
+        noResults.style.display = 'none';
+      }
+    }
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('filter-btn--active'));
+        btn.classList.add('filter-btn--active');
+        filterBlogs();
+      });
+    });
+
+    searchInput.addEventListener('input', filterBlogs);
+  </script>
+</body>
+
+</html>

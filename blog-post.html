@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post | Dr. Meera Sharma Skin & Hair Clinic</title>
+  <meta name="description" content="Loading blog post...">
+
+  <!-- Dynamic OG Tags -->
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
+  <meta property="og:url" content="">
+  <meta property="og:type" content="article">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/chatbot.css">
+  <link rel="stylesheet" href="css/blog-post.css">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json" id="article-schema"></script>
+</head>
+
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div class="progress-bar" id="progress-bar"></div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" data-config-text="clinicName">Dr. Meera Sharma</a>
+      <nav class="navbar__nav">
+        <ul class="navbar__links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctor.html">Doctor</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="#" data-config-href="whatsapp" class="btn btn--whatsapp btn--pill hide-on-mobile" target="_blank" id="nav-wa-link"><i
+            data-lucide="message-circle"></i> WhatsApp Us</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu"><i data-lucide="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- POST HERO SECTION -->
+  <section class="blog-post-hero">
+    <div class="container">
+      <div class="hero-content-wrapper" data-aos="fade-up">
+        <span class="category-badge" id="post-category">Category</span>
+        <h1 class="post-title" id="post-title">Loading Title...</h1>
+        <p class="post-excerpt" id="post-excerpt"></p>
+
+        <div class="author-row">
+          <div class="author-info">
+            <div class="author-photo-placeholder"></div>
+            <div class="author-details">
+              <strong id="post-author">Author Name</strong>
+              <span id="post-author-title">Author Title</span>
+            </div>
+          </div>
+          <div class="post-meta">
+            <span id="post-date"><i data-lucide="calendar"></i> Date</span>
+            <span id="post-read-time"><i data-lucide="clock"></i> Read Time</span>
+          </div>
+          <div class="share-buttons">
+            <button class="btn-share" id="btn-share-wa" aria-label="Share on WhatsApp"><i data-lucide="message-circle"></i></button>
+            <button class="btn-share" id="btn-copy-link" aria-label="Copy Link"><i data-lucide="link"></i></button>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="hero-image-placeholder" id="hero-image-placeholder"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLE LAYOUT -->
+  <section class="section pt-0">
+    <div class="container article-layout">
+      <!-- LEFT COLUMN -->
+      <div class="article-content" id="article-content" data-aos="fade-up">
+        <!-- Content injected via JS -->
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <aside class="sidebar">
+        <div class="sidebar-sticky" data-aos="fade-left">
+          
+          <div class="toc" id="table-of-contents">
+            <h4>Table of Contents</h4>
+            <ul id="toc-list">
+              <!-- TOC injected via JS -->
+            </ul>
+          </div>
+
+          <div class="sidebar-card booking-card">
+            <h4>Ready to see Dr. Sharma?</h4>
+            <p>Book a consultation to get personalized dermatological care tailored to your unique needs.</p>
+            <a href="booking.html" class="btn btn--primary btn--full mb-3">Book Now</a>
+            <a href="#" class="btn btn--whatsapp btn--full" id="sidebar-wa-btn" target="_blank"><i data-lucide="message-circle"></i> WhatsApp Us</a>
+          </div>
+
+          <div class="sidebar-card share-card">
+            <h4>Share This Post</h4>
+            <div class="share-buttons-large">
+              <button class="btn btn--outline btn--full mb-3" id="btn-share-wa-sidebar"><i data-lucide="message-circle"></i> WhatsApp</button>
+              <button class="btn btn--outline btn--full" id="btn-copy-link-sidebar"><i data-lucide="link"></i> <span id="copy-text">Copy Link</span></button>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- AUTHOR BIO SECTION -->
+  <section class="section bg-surface">
+    <div class="container">
+      <div class="author-bio" data-aos="fade-up">
+        <div class="author-bio-photo"></div>
+        <div class="author-bio-content">
+          <h3 id="bio-name">Dr. Name</h3>
+          <p class="bio-credentials" id="bio-credentials">Credentials</p>
+          <p class="bio-text" id="bio-text">Bio description.</p>
+          <a href="doctor.html" class="btn btn--primary mt-3">Book Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS SECTION PLACEHOLDER -->
+  <section class="section">
+    <div class="container max-w-md text-center" data-aos="zoom-in">
+      <h2>Questions About This Topic?</h2>
+      <p class="mb-6">Ask Dr. Sharma directly on WhatsApp</p>
+      <a href="#" class="btn btn--whatsapp btn--large" id="comments-wa-btn" target="_blank"><i data-lucide="message-circle"></i> Chat on WhatsApp</a>
+      <p class="text-muted mt-4 text-sm">We respond within 2 hours during clinic hours (Mon-Sat, 10am-7pm)</p>
+    </div>
+  </section>
+
+  <!-- RELATED POSTS SECTION -->
+  <section class="section bg-surface">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <h2 class="section-title">You Might Also Like</h2>
+      </div>
+      <div class="blog-grid" id="related-posts-grid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Dr. Meera Sharma</h3>
+          <p>Mumbai's Most Trusted Skin Specialist</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram" data-config-href="instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" aria-label="Facebook" data-config-href="facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" aria-label="YouTube" data-config-href="youtube"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#acne">Acne Treatment</a></li>
+            <li><a href="services.html#hair-loss">Hair Loss</a></li>
+            <li><a href="services.html#laser">Laser</a></li>
+            <li><a href="services.html#pigmentation">Pigmentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="doctor.html">About Doctor</a></li>
+            <li><a href="gallery.html">Results & Gallery</a></li>
+            <li><a href="blog.html">Skin Care Blog</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><i data-lucide="map-pin"></i> <span data-config-text="area">Bandra West</span>, <span data-config-text="city">Mumbai</span></li>
+            <li><i data-lucide="phone"></i> <span id="footer-phone">+91 98765 43210</span></li>
+            <li><i data-lucide="mail"></i> <span id="footer-email">hello@drmeera.in</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Dr. Meera Sharma Clinic. All rights reserved.</p>
+        <p>Made with ❤️ in Mumbai</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING ELEMENTS -->
+  <a href="#" class="floating-wa" id="floating-wa-btn" target="_blank" aria-label="Chat with us" data-config-href="whatsapp">
+    <i data-lucide="message-circle"></i>
+    <div class="pulse-ring"></div>
+  </a>
+  <button id="back-to-top" class="back-to-top" aria-label="Back to Top"><i data-lucide="arrow-up"></i></button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/blogs-data.js"></script>
+  <script src="js/ga_tracking.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script>
+    // Initialize Icons
+    lucide.createIcons();
+    AOS.init({ duration: 800, once: true, offset: 100 });
+
+    // Sticky Navbar & Mobile Menu
+    const navbar = document.getElementById('navbar');
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+      
+      // Back to top button
+      const backToTop = document.getElementById('back-to-top');
+      if (window.scrollY > 300) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    document.getElementById('back-to-top').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Populate from CONFIG
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+    document.getElementById('footer-phone').textContent = CONFIG.phone;
+    document.getElementById('footer-email').textContent = CONFIG.email;
+    const waLink = `https://wa.me/${CONFIG.whatsappNumber}?text=Hi%20Dr.%20Meera,%20I%20am%20reading%20your%20blog%20and%20have%20a%20query.`;
+    document.getElementById('nav-wa-link').href = waLink;
+    document.getElementById('sidebar-wa-btn').href = waLink;
+    document.getElementById('comments-wa-btn').href = waLink;
+    document.getElementById('floating-wa-btn').href = waLink;
+
+    document.getElementById('bio-name').textContent = CONFIG.doctorName;
+    document.getElementById('bio-credentials').textContent = CONFIG.credentials;
+    document.getElementById('bio-text').innerHTML = `With over ${CONFIG.yearsExperience} experience and ${CONFIG.patientsTreated} patients treated, ${CONFIG.doctorName} is Mumbai's trusted expert for science-backed skin and hair care.`;
+
+    // Copy Link Logic
+    const copyLink = () => {
+      navigator.clipboard.writeText(window.location.href).then(() => {
+        const copyText = document.getElementById('copy-text');
+        const originalText = copyText.textContent;
+        copyText.textContent = "Copied!";
+        setTimeout(() => { copyText.textContent = originalText; }, 2000);
+      });
+    };
+    document.getElementById('btn-copy-link').addEventListener('click', copyLink);
+    document.getElementById('btn-copy-link-sidebar').addEventListener('click', copyLink);
+
+    // Share WA logic
+    const shareWa = () => {
+      const url = encodeURIComponent(window.location.href);
+      const title = encodeURIComponent(document.title);
+      window.open(`https://api.whatsapp.com/send?text=${title}%20${url}`, '_blank');
+    };
+    document.getElementById('btn-share-wa').addEventListener('click', shareWa);
+    document.getElementById('btn-share-wa-sidebar').addEventListener('click', shareWa);
+
+    // Main Blog Logic
+    async function initBlogPost() {
+      // 1. Read ?id= from URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const urlId = urlParams.get('id');
+
+      if (!urlId) {
+        window.location.href = 'blog.html';
+        return;
+      }
+
+      try {
+        // 2. Load from js/blogs-data.js
+        const posts = typeof BLOG_POSTS !== 'undefined' ? BLOG_POSTS : [];
+
+        // 3. Find post
+        const post = posts.find(p => p.id === urlId);
+
+        // 4. If not found → redirect
+        if (!post) {
+          window.location.href = 'blog.html';
+          return;
+        }
+
+        // 5. Set document.title
+        document.title = `${post.metaTitle} | ${CONFIG.clinicName}`;
+
+        // 6. Set all meta tags dynamically
+        document.querySelector('meta[name="description"]').setAttribute("content", post.metaDescription);
+        document.querySelector('meta[property="og:title"]').setAttribute("content", post.metaTitle);
+        document.querySelector('meta[property="og:description"]').setAttribute("content", post.metaDescription);
+        document.querySelector('meta[property="og:url"]').setAttribute("content", window.location.href);
+        document.querySelector('link[rel="canonical"]').setAttribute("href", window.location.href);
+
+        // 7. Set article schema JSON-LD
+        const schema = {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": post.title,
+          "description": post.metaDescription,
+          "author": {
+            "@type": "Person",
+            "name": post.author === "{{CONFIG_AUTHOR_NAME}}" ? CONFIG.doctorName : post.author
+          },
+          "datePublished": post.dateISO,
+          "publisher": {
+            "@type": "Organization",
+            "name": CONFIG.clinicName
+          }
+        };
+        document.getElementById('article-schema').textContent = JSON.stringify(schema);
+
+        // 8. Render hero section content
+        document.getElementById('post-category').textContent = post.category;
+        document.getElementById('post-category').className = `category-badge category-${post.category.toLowerCase()}`;
+        document.getElementById('post-title').textContent = post.title;
+        document.getElementById('post-excerpt').textContent = post.excerpt;
+        
+        const authorName = post.author === "{{CONFIG_AUTHOR_NAME}}" ? CONFIG.doctorName : post.author;
+        document.getElementById('post-author').textContent = authorName;
+        document.getElementById('post-author-title').textContent = post.authorTitle;
+        document.getElementById('post-date').innerHTML = `<i data-lucide="calendar"></i> ${post.date}`;
+        document.getElementById('post-read-time').innerHTML = `<i data-lucide="clock"></i> ${post.readTime}`;
+        // Render hero image
+        const heroEl = document.getElementById('hero-image-placeholder');
+        if (post.heroImage) {
+          heroEl.innerHTML = `<img src="${post.heroImage}" alt="${post.heroImageAlt}" style="width:100%;height:100%;object-fit:cover;">`;
+          heroEl.style.background = 'none';
+        } else {
+          heroEl.textContent = post.heroImageAlt;
+        }
+        heroEl.setAttribute('aria-label', post.heroImageAlt);
+
+        // 9. Render all content blocks
+        const contentContainer = document.getElementById('article-content');
+        let html = '';
+        let blockCount = 0;
+
+        const renderBlock = (block) => {
+          switch (block.type) {
+            case 'paragraph':
+              return `<p>${block.text}</p>`;
+            case 'heading':
+              if (block.level === 2) {
+                const slug = block.text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                return `<h2 id="${slug}">${block.text}</h2>`;
+              }
+              return `<h3>${block.text}</h3>`;
+            case 'subheading':
+              return `<h3>${block.text}</h3>`;
+            case 'list':
+              const tag = block.style === 'numbered' ? 'ol' : 'ul';
+              const items = block.items.map(item => `<li>${item}</li>`).join('');
+              return `<${tag}>${items}</${tag}>`;
+            case 'callout':
+              return `<div class="callout callout-${block.style}">
+                        <div class="callout-header">
+                          <i data-lucide="${block.style === 'warning' ? 'alert-triangle' : (block.style === 'tip' ? 'lightbulb' : 'info')}"></i>
+                          <strong>${block.title}</strong>
+                        </div>
+                        <p>${block.text}</p>
+                      </div>`;
+            case 'image':
+              return `<figure class="article-image">
+                        <div class="article-image-placeholder">${block.alt}</div>
+                        <figcaption>${block.caption}</figcaption>
+                      </figure>`;
+            case 'quote':
+              return `<blockquote class="article-quote">
+                        <p>"${block.text}"</p>
+                        <cite>— ${block.author === "{{CONFIG_AUTHOR_NAME}}" ? CONFIG.doctorName : block.author}</cite>
+                      </blockquote>`;
+            case 'divider':
+              return `<hr class="article-divider">`;
+            case 'cta':
+              return `<div class="article-cta">
+                        <h3>${block.heading}</h3>
+                        <p>${block.text}</p>
+                        <a href="${block.buttonLink}" class="btn btn--primary">${block.buttonText}</a>
+                      </div>`;
+            default:
+              return '';
+          }
+        };
+
+        post.content.forEach((block) => {
+          html += renderBlock(block);
+          blockCount++;
+          
+          // Inline CTA after every 3rd block
+          if (blockCount % 3 === 0 && blockCount < post.content.length) {
+            html += `
+              <div class="inline-cta" id="inline-cta-${blockCount}">
+                <button class="inline-cta-close" aria-label="Close" onclick="this.parentElement.style.display='none'"><i data-lucide="x"></i></button>
+                <p>Have a skin concern? Book a free assessment</p>
+                <a href="#" data-config-href="whatsapp" target="_blank" class="btn btn--whatsapp btn--sm" data-config-href="whatsapp"><i data-lucide="message-circle"></i> WhatsApp Us</a>
+              </div>
+            `;
+          }
+        });
+
+        contentContainer.innerHTML = html;
+        lucide.createIcons();
+
+        // 10. Auto-generate table of contents from H2s
+        const tocList = document.getElementById('toc-list');
+        const h2Elements = contentContainer.querySelectorAll('h2');
+        
+        if (h2Elements.length > 0) {
+          h2Elements.forEach(h2 => {
+            const li = document.createElement('li');
+            const a = document.createElement('a');
+            a.href = `#${h2.id}`;
+            a.textContent = h2.textContent;
+            a.className = 'toc-link';
+            
+            a.addEventListener('click', (e) => {
+              e.preventDefault();
+              const target = document.getElementById(h2.id);
+              const y = target.getBoundingClientRect().top + window.scrollY - 100; // offset for sticky nav
+              window.scrollTo({ top: y, behavior: 'smooth' });
+            });
+            
+            li.appendChild(a);
+            tocList.appendChild(li);
+          });
+        } else {
+          document.getElementById('table-of-contents').style.display = 'none';
+        }
+
+        // 11. Render related posts
+        const relatedGrid = document.getElementById('related-posts-grid');
+        let relatedPostIds = post.relatedPosts || [];
+        
+        // Find 1 random post if we don't have 3
+        if (relatedPostIds.length < 3) {
+          const availablePosts = posts.filter(p => p.id !== urlId && !relatedPostIds.includes(p.id));
+          if (availablePosts.length > 0) {
+            const randomPost = availablePosts[Math.floor(Math.random() * availablePosts.length)];
+            relatedPostIds.push(randomPost.id);
+          }
+        }
+        
+        // Only take up to 3
+        relatedPostIds = relatedPostIds.slice(0, 3);
+        
+        relatedPostIds.forEach(id => {
+          const rp = posts.find(p => p.id === id);
+          if (rp) {
+            relatedGrid.innerHTML += `
+              <article class="blog-card" data-category="${rp.category}">
+                <div class="blog-thumbnail-placeholder" style="background-color: var(--primary); color: white; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center;">${rp.heroImageAlt || 'Blog Image'}</div>
+                <div class="blog-card-content">
+                  <div class="blog-meta">
+                    <span class="badge badge--primary">${rp.category}</span>
+                    <span><i data-lucide="calendar"></i> ${rp.date}</span>
+                    <span><i data-lucide="clock"></i> ${rp.readTime}</span>
+                  </div>
+                  <h3 class="blog-title"><a href="blog-post.html?id=${rp.id}">${rp.title}</a></h3>
+                  <p class="blog-excerpt">${rp.excerpt}</p>
+                  <a href="blog-post.html?id=${rp.id}" class="blog-read-more">Read More <i data-lucide="arrow-right"></i></a>
+                </div>
+              </article>
+            `;
+          }
+        });
+        lucide.createIcons();
+
+        // 12. Track GA4 event
+        if (typeof dataLayer !== 'undefined') {
+          dataLayer.push({
+            event: 'blog_post_view',
+            post_id: post.id,
+            post_category: post.category
+          });
+        }
+
+        // 13. Initialize reading progress bar
+        const progressBar = document.getElementById('progress-bar');
+        window.addEventListener('scroll', () => {
+          const winScroll = document.documentElement.scrollTop;
+          const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+          const scrolled = (winScroll / height) * 100;
+          progressBar.style.width = scrolled + '%';
+        });
+
+        // 14. Initialize TOC scroll spy
+        window.addEventListener('scroll', () => {
+          const scrollPosition = window.scrollY + 150; // offset
+          let currentId = null;
+          
+          h2Elements.forEach(h2 => {
+            if (h2.offsetTop <= scrollPosition) {
+              currentId = h2.id;
+            }
+          });
+          
+          document.querySelectorAll('.toc-link').forEach(link => {
+            link.classList.remove('active');
+            if (currentId && link.getAttribute('href') === `#${currentId}`) {
+              link.classList.add('active');
+            }
+          });
+        });
+
+      } catch (error) {
+        console.error("Error loading blog post:", error);
+      }
+    }
+
+    // Initialize on load
+    document.addEventListener('DOMContentLoaded', initBlogPost);
+  </script>
+</body>
+
+</html>

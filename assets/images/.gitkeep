@@ -1,0 +1,12 @@
+# This file keeps the assets/images/ folder tracked in version control.
+# Replace this file with actual clinic images when going live.
+#
+# Required images (add to this folder):
+#   og-cover.jpg       — Open Graph cover (1200x630)
+#   og-services.jpg    — Services page OG image
+#   og-doctor.jpg      — Doctor page OG image
+#   og-booking.jpg     — Booking page OG image
+#   og-gallery.jpg     — Gallery page OG image
+#   og-blog.jpg        — Blog page OG image
+#   doctor-photo.jpg   — Doctor portrait (square, min 600x600)
+#   clinic-exterior.jpg — Clinic front photo
